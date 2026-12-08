@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "phantomvisuals",
+  "version": "${version}",
+  "name": "Phantom Visuals",
+  "description": "Client-side phantom spawner mobs, damager and chunk loader visuals.",
+  "authors": ["you"],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": { "client": ["com.phantomvisuals.PhantomVisualsClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
